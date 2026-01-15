@@ -1,0 +1,4 @@
+pycryptodome==3.22.0
+pycryptodome-test-vectors==1.0.21
+pycryptodomex==3.22.0
+pywin32==310

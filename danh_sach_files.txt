@@ -1,0 +1,3181 @@
+Danh sách file và folder trong: C:\Users\treant\AppData\Local\Google\Chrome\User Data
+Thời gian quét: 2026-01-14 20:52:54
+================================================================================
+
+[Folder] ActorSafetyLists
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\ActorSafetyLists
+  Sửa đổi: 2026-01-14 13:11:23
+
+[Folder] AmountExtractionHeuristicRegexes
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\AmountExtractionHeuristicRegexes
+  Sửa đổi: 2026-01-14 13:11:24
+
+[Folder] AutofillStates
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\AutofillStates
+  Sửa đổi: 2026-01-14 13:11:23
+
+[Folder] BrowserMetrics
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\BrowserMetrics
+  Sửa đổi: 2026-01-14 13:11:22
+
+  [File] BrowserMetrics-696795FA-4FC.pma
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\BrowserMetrics\BrowserMetrics-696795FA-4FC.pma
+    Kích thước: 4.00 MB
+    Sửa đổi: 2026-01-14 13:42:23
+
+[File] BrowserMetrics-spare.pma
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\BrowserMetrics-spare.pma
+  Kích thước: 4.00 MB
+  Sửa đổi: 2026-01-14 13:12:52
+
+[Folder] CertificateRevocation
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\CertificateRevocation
+  Sửa đổi: 2026-01-14 13:11:23
+
+[Folder] component_crx_cache
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\component_crx_cache
+  Sửa đổi: 2026-01-14 13:11:33
+
+  [File] metadata.json
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\component_crx_cache\metadata.json
+    Kích thước: 13.00 B
+    Sửa đổi: 2026-01-14 13:11:33
+
+[Folder] CookieReadinessList
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\CookieReadinessList
+  Sửa đổi: 2026-01-14 13:11:23
+
+[Folder] Crashpad
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Crashpad
+  Sửa đổi: 2026-01-14 13:11:03
+
+  [Folder] attachments
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Crashpad\attachments
+    Sửa đổi: 2026-01-14 13:11:03
+
+  [File] metadata
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Crashpad\metadata
+    Kích thước: 0.00 B
+    Sửa đổi: 2026-01-14 13:11:03
+
+  [Folder] reports
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Crashpad\reports
+    Sửa đổi: 2026-01-14 13:11:03
+
+  [File] settings.dat
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Crashpad\settings.dat
+    Kích thước: 40.00 B
+    Sửa đổi: 2026-01-14 13:12:45
+
+[File] CrashpadMetrics-active.pma
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\CrashpadMetrics-active.pma
+  Kích thước: 1.00 MB
+  Sửa đổi: 2026-01-14 13:11:30
+
+[Folder] Crowd Deny
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Crowd Deny
+  Sửa đổi: 2026-01-14 13:11:23
+
+[Folder] Default
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default
+  Sửa đổi: 2026-01-14 13:15:39
+
+  [File] Account Web Data
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Account Web Data
+    Kích thước: 76.00 KB
+    Sửa đổi: 2026-01-14 13:11:23
+
+  [File] Account Web Data-journal
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Account Web Data-journal
+    Kích thước: 0.00 B
+    Sửa đổi: 2026-01-14 13:11:23
+
+  [File] Affiliation Database
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Affiliation Database
+    Kích thước: 52.00 KB
+    Sửa đổi: 2026-01-14 13:11:23
+
+  [File] Affiliation Database-journal
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Affiliation Database-journal
+    Kích thước: 0.00 B
+    Sửa đổi: 2026-01-14 13:11:23
+
+  [Folder] AutofillAiModelCache
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\AutofillAiModelCache
+    Sửa đổi: 2026-01-14 13:11:51
+
+    [File] LOCK
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\AutofillAiModelCache\LOCK
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:51
+
+    [File] LOG
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\AutofillAiModelCache\LOG
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:51
+
+  [Folder] AutofillStrikeDatabase
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\AutofillStrikeDatabase
+    Sửa đổi: 2026-01-14 13:11:51
+
+    [File] LOCK
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\AutofillStrikeDatabase\LOCK
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:51
+
+    [File] LOG
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\AutofillStrikeDatabase\LOG
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:51
+
+  [Folder] blob_storage
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\blob_storage
+    Sửa đổi: 2026-01-14 13:11:27
+
+    [Folder] 3b0c06a1-6737-4d65-814d-496ca60c3669
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\blob_storage\3b0c06a1-6737-4d65-814d-496ca60c3669
+      Sửa đổi: 2026-01-14 13:11:27
+
+  [File] BookmarkMergedSurfaceOrdering
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\BookmarkMergedSurfaceOrdering
+    Kích thước: 6.00 B
+    Sửa đổi: 2026-01-14 13:11:36
+
+  [File] BrowsingTopicsSiteData
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\BrowsingTopicsSiteData
+    Kích thước: 28.00 KB
+    Sửa đổi: 2026-01-14 13:11:51
+
+  [File] BrowsingTopicsSiteData-journal
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\BrowsingTopicsSiteData-journal
+    Kích thước: 0.00 B
+    Sửa đổi: 2026-01-14 13:11:51
+
+  [File] BrowsingTopicsState
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\BrowsingTopicsState
+    Kích thước: 414.00 B
+    Sửa đổi: 2026-01-14 13:11:51
+
+  [Folder] BudgetDatabase
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\BudgetDatabase
+    Sửa đổi: 2026-01-14 13:11:51
+
+    [File] LOCK
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\BudgetDatabase\LOCK
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:51
+
+    [File] LOG
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\BudgetDatabase\LOG
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:51
+
+  [Folder] Cache
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Cache
+    Sửa đổi: 2026-01-14 13:11:23
+
+    [Folder] Cache_Data
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Cache\Cache_Data
+      Sửa đổi: 2026-01-14 13:11:36
+
+      [File] data_0
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Cache\Cache_Data\data_0
+        Kích thước: 44.00 KB
+        Sửa đổi: 2026-01-14 13:11:26
+
+      [File] data_1
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Cache\Cache_Data\data_1
+        Kích thước: 264.00 KB
+        Sửa đổi: 2026-01-14 13:11:25
+
+      [File] data_2
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Cache\Cache_Data\data_2
+        Kích thước: 1.01 MB
+        Sửa đổi: 2026-01-14 13:11:35
+
+      [File] data_3
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Cache\Cache_Data\data_3
+        Kích thước: 4.01 MB
+        Sửa đổi: 2026-01-14 13:11:26
+
+      [File] f_000001
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Cache\Cache_Data\f_000001
+        Kích thước: 79.20 KB
+        Sửa đổi: 2026-01-14 13:11:36
+
+      [File] index
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Cache\Cache_Data\index
+        Kích thước: 256.36 KB
+        Sửa đổi: 2026-01-14 13:11:25
+
+    [Folder] No_Vary_Search
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Cache\No_Vary_Search
+      Sửa đổi: 2026-01-14 13:11:30
+
+      [File] journal.baj
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Cache\No_Vary_Search\journal.baj
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:30
+
+      [File] snapshot.baf
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Cache\No_Vary_Search\snapshot.baf
+        Kích thước: 20.00 B
+        Sửa đổi: 2026-01-14 13:11:29
+
+  [Folder] chrome_cart_db
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\chrome_cart_db
+    Sửa đổi: 2026-01-14 13:11:24
+
+    [File] LOCK
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\chrome_cart_db\LOCK
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:24
+
+    [File] LOG
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\chrome_cart_db\LOG
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:24
+
+  [Folder] ClientCertificates
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\ClientCertificates
+    Sửa đổi: 2026-01-14 13:11:23
+
+    [File] LOCK
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\ClientCertificates\LOCK
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:23
+
+    [File] LOG
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\ClientCertificates\LOG
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:23
+
+  [Folder] Code Cache
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Code Cache
+    Sửa đổi: 2026-01-14 13:11:24
+
+    [Folder] js
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Code Cache\js
+      Sửa đổi: 2026-01-14 13:11:24
+
+      [File] index
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Code Cache\js\index
+        Kích thước: 24.00 B
+        Sửa đổi: 2026-01-14 13:11:24
+
+      [Folder] index-dir
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Code Cache\js\index-dir
+        Sửa đổi: 2026-01-14 13:11:24
+
+        [File] the-real-index
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Code Cache\js\index-dir\the-real-index
+          Kích thước: 48.00 B
+          Sửa đổi: 2026-01-14 13:11:24
+
+    [Folder] wasm
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Code Cache\wasm
+      Sửa đổi: 2026-01-14 13:11:24
+
+      [File] index
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Code Cache\wasm\index
+        Kích thước: 24.00 B
+        Sửa đổi: 2026-01-14 13:11:24
+
+      [Folder] index-dir
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Code Cache\wasm\index-dir
+        Sửa đổi: 2026-01-14 13:11:24
+
+        [File] the-real-index
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Code Cache\wasm\index-dir\the-real-index
+          Kích thước: 48.00 B
+          Sửa đổi: 2026-01-14 13:11:24
+
+  [Folder] Collaboration
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Collaboration
+    Sửa đổi: 2026-01-14 13:11:29
+
+    [File] MessageDB
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Collaboration\MessageDB
+      Kích thước: 20.00 KB
+      Sửa đổi: 2026-01-14 13:11:29
+
+    [File] MessageDB-journal
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Collaboration\MessageDB-journal
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:29
+
+  [Folder] commerce_subscription_db
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\commerce_subscription_db
+    Sửa đổi: 2026-01-14 13:11:24
+
+    [File] LOCK
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\commerce_subscription_db\LOCK
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:24
+
+    [File] LOG
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\commerce_subscription_db\LOG
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:24
+
+  [Folder] DataSharing
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\DataSharing
+    Sửa đổi: 2026-01-14 13:11:29
+
+    [File] DataSharingDB
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\DataSharing\DataSharingDB
+      Kích thước: 20.00 KB
+      Sửa đổi: 2026-01-14 13:11:29
+
+    [File] DataSharingDB-journal
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\DataSharing\DataSharingDB-journal
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:29
+
+  [Folder] DawnGraphiteCache
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\DawnGraphiteCache
+    Sửa đổi: 2026-01-14 13:11:26
+
+    [File] data_0
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\DawnGraphiteCache\data_0
+      Kích thước: 8.00 KB
+      Sửa đổi: 2026-01-14 13:11:26
+
+    [File] data_1
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\DawnGraphiteCache\data_1
+      Kích thước: 264.00 KB
+      Sửa đổi: 2026-01-14 13:11:32
+
+    [File] data_2
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\DawnGraphiteCache\data_2
+      Kích thước: 8.00 KB
+      Sửa đổi: 2026-01-14 13:11:26
+
+    [File] data_3
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\DawnGraphiteCache\data_3
+      Kích thước: 8.00 KB
+      Sửa đổi: 2026-01-14 13:11:26
+
+    [File] index
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\DawnGraphiteCache\index
+      Kích thước: 256.36 KB
+      Sửa đổi: 2026-01-14 13:11:26
+
+  [Folder] DawnWebGPUCache
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\DawnWebGPUCache
+    Sửa đổi: 2026-01-14 13:11:26
+
+    [File] data_0
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\DawnWebGPUCache\data_0
+      Kích thước: 8.00 KB
+      Sửa đổi: 2026-01-14 13:11:25
+
+    [File] data_1
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\DawnWebGPUCache\data_1
+      Kích thước: 264.00 KB
+      Sửa đổi: 2026-01-14 13:11:32
+
+    [File] data_2
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\DawnWebGPUCache\data_2
+      Kích thước: 8.00 KB
+      Sửa đổi: 2026-01-14 13:11:26
+
+    [File] data_3
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\DawnWebGPUCache\data_3
+      Kích thước: 8.00 KB
+      Sửa đổi: 2026-01-14 13:11:26
+
+    [File] index
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\DawnWebGPUCache\index
+      Kích thước: 256.36 KB
+      Sửa đổi: 2026-01-14 13:11:25
+
+  [File] DIPS
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\DIPS
+    Kích thước: 4.00 KB
+    Sửa đổi: 2026-01-14 13:11:31
+
+  [File] DIPS-wal
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\DIPS-wal
+    Kích thước: 44.29 KB
+    Sửa đổi: 2026-01-14 13:11:51
+
+  [Folder] discounts_db
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\discounts_db
+    Sửa đổi: 2026-01-14 13:11:24
+
+    [File] LOCK
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\discounts_db\LOCK
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:24
+
+    [File] LOG
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\discounts_db\LOG
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:24
+
+  [Folder] discount_infos_db
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\discount_infos_db
+    Sửa đổi: 2026-01-14 13:11:24
+
+    [File] LOCK
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\discount_infos_db\LOCK
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:24
+
+    [File] LOG
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\discount_infos_db\LOG
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:24
+
+  [Folder] Download Service
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Download Service
+    Sửa đổi: 2026-01-14 13:11:52
+
+    [Folder] EntryDB
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Download Service\EntryDB
+      Sửa đổi: 2026-01-14 13:11:52
+
+      [File] LOCK
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Download Service\EntryDB\LOCK
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:52
+
+      [File] LOG
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Download Service\EntryDB\LOG
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:52
+
+    [Folder] Files
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Download Service\Files
+      Sửa đổi: 2026-01-14 13:12:24
+
+  [Folder] Extension Rules
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extension Rules
+    Sửa đổi: 2026-01-14 13:11:24
+
+    [File] 000003.log
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extension Rules\000003.log
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:24
+
+    [File] CURRENT
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extension Rules\CURRENT
+      Kích thước: 16.00 B
+      Sửa đổi: 2026-01-14 13:11:24
+
+    [File] LOCK
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extension Rules\LOCK
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:23
+
+    [File] LOG
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extension Rules\LOG
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:23
+
+    [File] MANIFEST-000001
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extension Rules\MANIFEST-000001
+      Kích thước: 41.00 B
+      Sửa đổi: 2026-01-14 13:11:23
+
+  [Folder] Extension Scripts
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extension Scripts
+    Sửa đổi: 2026-01-14 13:11:24
+
+    [File] 000003.log
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extension Scripts\000003.log
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:24
+
+    [File] CURRENT
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extension Scripts\CURRENT
+      Kích thước: 16.00 B
+      Sửa đổi: 2026-01-14 13:11:24
+
+    [File] LOCK
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extension Scripts\LOCK
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:24
+
+    [File] LOG
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extension Scripts\LOG
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:24
+
+    [File] MANIFEST-000001
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extension Scripts\MANIFEST-000001
+      Kích thước: 41.00 B
+      Sửa đổi: 2026-01-14 13:11:24
+
+  [Folder] Extension State
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extension State
+    Sửa đổi: 2026-01-14 13:11:25
+
+    [File] 000003.log
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extension State\000003.log
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:25
+
+    [File] CURRENT
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extension State\CURRENT
+      Kích thước: 16.00 B
+      Sửa đổi: 2026-01-14 13:11:25
+
+    [File] LOCK
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extension State\LOCK
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:25
+
+    [File] LOG
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extension State\LOG
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:25
+
+    [File] MANIFEST-000001
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extension State\MANIFEST-000001
+      Kích thước: 41.00 B
+      Sửa đổi: 2026-01-14 13:11:25
+
+  [Folder] Extensions
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions
+    Sửa đổi: 2026-01-14 13:12:23
+
+    [Folder] ghbmnnjooekpmoecnnnilnnbdlolhkhi
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi
+      Sửa đổi: 2026-01-14 13:12:08
+
+      [Folder] 1.100.1_0
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0
+        Sửa đổi: 2026-01-14 13:12:01
+
+        [File] 128.png
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\128.png
+          Kích thước: 4.95 KB
+          Sửa đổi: 2026-01-14 13:12:01
+
+        [File] dasherSettingSchema.json
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\dasherSettingSchema.json
+          Kích thước: 854.00 B
+          Sửa đổi: 2026-01-06 07:11:12
+
+        [File] manifest.json
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\manifest.json
+          Kích thước: 2.47 KB
+          Sửa đổi: 2026-01-14 13:11:58
+
+        [File] offscreendocument.html
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\offscreendocument.html
+          Kích thước: 97.00 B
+          Sửa đổi: 2026-01-06 07:11:12
+
+        [File] offscreendocument_main.js
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\offscreendocument_main.js
+          Kích thước: 113.95 KB
+          Sửa đổi: 2026-01-06 07:11:12
+
+        [File] page_embed_script.js
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\page_embed_script.js
+          Kích thước: 339.00 B
+          Sửa đổi: 2026-01-06 07:11:12
+
+        [File] service_worker_bin_prod.js
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\service_worker_bin_prod.js
+          Kích thước: 119.35 KB
+          Sửa đổi: 2026-01-06 07:11:12
+
+        [Folder] _locales
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales
+          Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] af
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\af
+            Sửa đổi: 2026-01-14 13:12:01
+
+          [Folder] am
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\am
+            Sửa đổi: 2026-01-14 13:12:01
+
+          [Folder] ar
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\ar
+            Sửa đổi: 2026-01-14 13:12:01
+
+          [Folder] as
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\as
+            Sửa đổi: 2026-01-14 13:11:55
+
+          [Folder] az
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\az
+            Sửa đổi: 2026-01-14 13:12:01
+
+          [Folder] be
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\be
+            Sửa đổi: 2026-01-14 13:11:54
+
+          [Folder] bg
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\bg
+            Sửa đổi: 2026-01-14 13:12:01
+
+          [Folder] bn
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\bn
+            Sửa đổi: 2026-01-14 13:12:01
+
+          [Folder] ca
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\ca
+            Sửa đổi: 2026-01-14 13:12:01
+
+          [Folder] cs
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\cs
+            Sửa đổi: 2026-01-14 13:12:01
+
+          [Folder] cy
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\cy
+            Sửa đổi: 2026-01-14 13:11:53
+
+          [Folder] da
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\da
+            Sửa đổi: 2026-01-14 13:12:01
+
+          [Folder] de
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\de
+            Sửa đổi: 2026-01-14 13:12:04
+
+          [Folder] el
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\el
+            Sửa đổi: 2026-01-14 13:12:06
+
+          [Folder] en
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\en
+            Sửa đổi: 2026-01-14 13:12:06
+
+          [Folder] en_CA
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\en_CA
+            Sửa đổi: 2026-01-14 13:12:06
+
+          [Folder] en_GB
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\en_GB
+            Sửa đổi: 2026-01-14 13:12:06
+
+          [Folder] en_US
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\en_US
+            Sửa đổi: 2026-01-14 13:12:06
+
+          [Folder] es
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\es
+            Sửa đổi: 2026-01-14 13:12:06
+
+          [Folder] es_419
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\es_419
+            Sửa đổi: 2026-01-14 13:12:06
+
+          [Folder] et
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\et
+            Sửa đổi: 2026-01-14 13:12:06
+
+          [Folder] eu
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\eu
+            Sửa đổi: 2026-01-14 13:11:55
+
+          [Folder] fa
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\fa
+            Sửa đổi: 2026-01-14 13:12:06
+
+          [Folder] fi
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\fi
+            Sửa đổi: 2026-01-14 13:12:06
+
+          [Folder] fil
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\fil
+            Sửa đổi: 2026-01-14 13:12:06
+
+          [Folder] fr
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\fr
+            Sửa đổi: 2026-01-14 13:12:06
+
+          [Folder] fr_CA
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\fr_CA
+            Sửa đổi: 2026-01-14 13:12:06
+
+          [Folder] gl
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\gl
+            Sửa đổi: 2026-01-14 13:11:55
+
+          [Folder] gu
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\gu
+            Sửa đổi: 2026-01-14 13:12:06
+
+          [Folder] hi
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\hi
+            Sửa đổi: 2026-01-14 13:12:06
+
+          [Folder] hr
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\hr
+            Sửa đổi: 2026-01-14 13:12:06
+
+          [Folder] hu
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\hu
+            Sửa đổi: 2026-01-14 13:12:06
+
+          [Folder] hy
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\hy
+            Sửa đổi: 2026-01-14 13:11:55
+
+          [Folder] id
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\id
+            Sửa đổi: 2026-01-14 13:12:06
+
+          [Folder] is
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\is
+            Sửa đổi: 2026-01-14 13:11:54
+
+          [Folder] it
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\it
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] iw
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\iw
+            Sửa đổi: 2026-01-14 13:11:54
+
+          [Folder] ja
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\ja
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] ka
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\ka
+            Sửa đổi: 2026-01-14 13:11:55
+
+          [Folder] kk
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\kk
+            Sửa đổi: 2026-01-14 13:11:54
+
+          [Folder] km
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\km
+            Sửa đổi: 2026-01-14 13:11:54
+
+          [Folder] kn
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\kn
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] ko
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\ko
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] lo
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\lo
+            Sửa đổi: 2026-01-14 13:11:54
+
+          [Folder] lt
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\lt
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] lv
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\lv
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] mk
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\mk
+            Sửa đổi: 2026-01-14 13:11:54
+
+          [Folder] ml
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\ml
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] mn
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\mn
+            Sửa đổi: 2026-01-14 13:11:53
+
+          [Folder] mr
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\mr
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] ms
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\ms
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] my
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\my
+            Sửa đổi: 2026-01-14 13:11:54
+
+          [Folder] ne
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\ne
+            Sửa đổi: 2026-01-14 13:11:53
+
+          [Folder] nl
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\nl
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] no
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\no
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] or
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\or
+            Sửa đổi: 2026-01-14 13:11:54
+
+          [Folder] pa
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\pa
+            Sửa đổi: 2026-01-14 13:11:54
+
+          [Folder] pl
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\pl
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] pt_BR
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\pt_BR
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] pt_PT
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\pt_PT
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] ro
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\ro
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] ru
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\ru
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] si
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\si
+            Sửa đổi: 2026-01-14 13:11:54
+
+          [Folder] sk
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\sk
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] sl
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\sl
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] sq
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\sq
+            Sửa đổi: 2026-01-14 13:11:53
+
+          [Folder] sr
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\sr
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] sv
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\sv
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] sw
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\sw
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] ta
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\ta
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] te
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\te
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] th
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\th
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] tr
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\tr
+            Sửa đổi: 2026-01-14 13:12:07
+
+          [Folder] uk
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\uk
+            Sửa đổi: 2026-01-14 13:12:08
+
+          [Folder] ur
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\ur
+            Sửa đổi: 2026-01-14 13:12:08
+
+          [Folder] uz
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\uz
+            Sửa đổi: 2026-01-14 13:12:08
+
+          [Folder] vi
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\vi
+            Sửa đổi: 2026-01-14 13:12:08
+
+          [Folder] zh_CN
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\zh_CN
+            Sửa đổi: 2026-01-14 13:12:08
+
+          [Folder] zh_HK
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\zh_HK
+            Sửa đổi: 2026-01-14 13:11:55
+
+          [Folder] zh_TW
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\zh_TW
+            Sửa đổi: 2026-01-14 13:12:08
+
+          [Folder] zu
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_locales\zu
+            Sửa đổi: 2026-01-14 13:11:53
+
+        [Folder] _metadata
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_metadata
+          Sửa đổi: 2026-01-14 13:12:08
+
+          [File] computed_hashes.json
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_metadata\computed_hashes.json
+            Kích thước: 5.78 KB
+            Sửa đổi: 2026-01-14 13:12:08
+
+          [File] verified_contents.json
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\_metadata\verified_contents.json
+            Kích thước: 11.63 KB
+            Sửa đổi: 2026-01-14 13:11:58
+
+    [Folder] nmmhkkegccagdldgiimedpiccmgmieda
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda
+      Sửa đổi: 2026-01-14 13:11:57
+
+      [Folder] 1.0.0.6_0
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0
+        Sửa đổi: 2026-01-14 13:11:55
+
+        [File] craw_background.js
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\craw_background.js
+          Kích thước: 531.88 KB
+          Sửa đổi: 2021-01-28 15:20:58
+
+        [File] craw_window.js
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\craw_window.js
+          Kích thước: 255.19 KB
+          Sửa đổi: 2021-01-28 15:20:56
+
+        [Folder] css
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\css
+          Sửa đổi: 2026-01-14 13:11:55
+
+          [File] craw_window.css
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\css\craw_window.css
+            Kích thước: 1.70 KB
+            Sửa đổi: 2013-10-07 12:22:20
+
+        [Folder] html
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\html
+          Sửa đổi: 2026-01-14 13:11:55
+
+          [File] craw_window.html
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\html\craw_window.html
+            Kích thước: 810.00 B
+            Sửa đổi: 2013-08-07 13:33:38
+
+        [Folder] images
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\images
+          Sửa đổi: 2026-01-14 13:11:56
+
+          [File] flapper.gif
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\images\flapper.gif
+            Kích thước: 68.71 KB
+            Sửa đổi: 2013-08-07 13:33:38
+
+          [File] icon_128.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\images\icon_128.png
+            Kích thước: 4.23 KB
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [File] icon_16.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\images\icon_16.png
+            Kích thước: 582.00 B
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [File] topbar_floating_button.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\images\topbar_floating_button.png
+            Kích thước: 160.00 B
+            Sửa đổi: 2013-08-07 13:33:38
+
+          [File] topbar_floating_button_close.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\images\topbar_floating_button_close.png
+            Kích thước: 252.00 B
+            Sửa đổi: 2013-08-07 13:33:38
+
+          [File] topbar_floating_button_hover.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\images\topbar_floating_button_hover.png
+            Kích thước: 160.00 B
+            Sửa đổi: 2013-08-07 13:33:38
+
+          [File] topbar_floating_button_maximize.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\images\topbar_floating_button_maximize.png
+            Kích thước: 166.00 B
+            Sửa đổi: 2013-08-07 13:33:38
+
+          [File] topbar_floating_button_pressed.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\images\topbar_floating_button_pressed.png
+            Kích thước: 160.00 B
+            Sửa đổi: 2013-08-07 13:33:38
+
+        [File] manifest.json
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\manifest.json
+          Kích thước: 1.29 KB
+          Sửa đổi: 2026-01-14 13:11:55
+
+        [Folder] _locales
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales
+          Sửa đổi: 2026-01-14 13:11:54
+
+          [Folder] bg
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\bg
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] ca
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\ca
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] cs
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\cs
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] da
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\da
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] de
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\de
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] el
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\el
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] en
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\en
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] en_GB
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\en_GB
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] es
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\es
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] es_419
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\es_419
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] et
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\et
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] fi
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\fi
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] fil
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\fil
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] fr
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\fr
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] hi
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\hi
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] hr
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\hr
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] hu
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\hu
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] id
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\id
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] it
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\it
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] ja
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\ja
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] ko
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\ko
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] lt
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\lt
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] lv
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\lv
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] nb
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\nb
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] nl
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\nl
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] pl
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\pl
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] pt_BR
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\pt_BR
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] pt_PT
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\pt_PT
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] ro
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\ro
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] ru
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\ru
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] sk
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\sk
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] sl
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\sl
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] sr
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\sr
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] sv
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\sv
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] th
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\th
+            Sửa đổi: 2026-01-14 13:11:56
+
+          [Folder] tr
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\tr
+            Sửa đổi: 2026-01-14 13:11:57
+
+          [Folder] uk
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\uk
+            Sửa đổi: 2026-01-14 13:11:57
+
+          [Folder] vi
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\vi
+            Sửa đổi: 2026-01-14 13:11:57
+
+          [Folder] zh_CN
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\zh_CN
+            Sửa đổi: 2026-01-14 13:11:57
+
+          [Folder] zh_TW
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_locales\zh_TW
+            Sửa đổi: 2026-01-14 13:11:57
+
+        [Folder] _metadata
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_metadata
+          Sửa đổi: 2026-01-14 13:11:57
+
+          [File] computed_hashes.json
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_metadata\computed_hashes.json
+            Kích thước: 10.95 KB
+            Sửa đổi: 2026-01-14 13:11:57
+
+          [File] verified_contents.json
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\_metadata\verified_contents.json
+            Kích thước: 7.60 KB
+            Sửa đổi: 2021-01-28 15:51:02
+
+  [File] Favicons
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Favicons
+    Kích thước: 20.00 KB
+    Sửa đổi: 2026-01-14 13:15:42
+
+  [File] Favicons-journal
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Favicons-journal
+    Kích thước: 0.00 B
+    Sửa đổi: 2026-01-14 13:15:42
+
+  [Folder] Feature Engagement Tracker
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Feature Engagement Tracker
+    Sửa đổi: 2026-01-14 13:11:51
+
+    [Folder] AvailabilityDB
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Feature Engagement Tracker\AvailabilityDB
+      Sửa đổi: 2026-01-14 13:11:51
+
+      [File] LOCK
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Feature Engagement Tracker\AvailabilityDB\LOCK
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:51
+
+      [File] LOG
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Feature Engagement Tracker\AvailabilityDB\LOG
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:51
+
+    [Folder] EventDB
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Feature Engagement Tracker\EventDB
+      Sửa đổi: 2026-01-14 13:11:51
+
+      [File] LOCK
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Feature Engagement Tracker\EventDB\LOCK
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:51
+
+      [File] LOG
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Feature Engagement Tracker\EventDB\LOG
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:51
+
+  [Folder] GCM Store
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\GCM Store
+    Sửa đổi: 2026-01-14 13:11:51
+
+    [File] 000003.log
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\GCM Store\000003.log
+      Kích thước: 1.13 KB
+      Sửa đổi: 2026-01-14 13:11:55
+
+    [File] CURRENT
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\GCM Store\CURRENT
+      Kích thước: 16.00 B
+      Sửa đổi: 2026-01-14 13:11:51
+
+    [Folder] Encryption
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\GCM Store\Encryption
+      Sửa đổi: 2026-01-14 13:11:51
+
+      [File] 000003.log
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\GCM Store\Encryption\000003.log
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:51
+
+      [File] CURRENT
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\GCM Store\Encryption\CURRENT
+        Kích thước: 16.00 B
+        Sửa đổi: 2026-01-14 13:11:51
+
+      [File] LOCK
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\GCM Store\Encryption\LOCK
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:51
+
+      [File] LOG
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\GCM Store\Encryption\LOG
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:51
+
+      [File] MANIFEST-000001
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\GCM Store\Encryption\MANIFEST-000001
+        Kích thước: 41.00 B
+        Sửa đổi: 2026-01-14 13:11:51
+
+    [File] LOCK
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\GCM Store\LOCK
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:51
+
+    [File] LOG
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\GCM Store\LOG
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:51
+
+    [File] MANIFEST-000001
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\GCM Store\MANIFEST-000001
+      Kích thước: 41.00 B
+      Sửa đổi: 2026-01-14 13:11:51
+
+  [File] Google Profile.ico
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Google Profile.ico
+    Kích thước: 192.98 KB
+    Sửa đổi: 2026-01-14 13:11:31
+
+  [Folder] GPUCache
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\GPUCache
+    Sửa đổi: 2026-01-14 13:11:25
+
+    [File] data_0
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\GPUCache\data_0
+      Kích thước: 8.00 KB
+      Sửa đổi: 2026-01-14 13:11:25
+
+    [File] data_1
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\GPUCache\data_1
+      Kích thước: 264.00 KB
+      Sửa đổi: 2026-01-14 13:11:32
+
+    [File] data_2
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\GPUCache\data_2
+      Kích thước: 8.00 KB
+      Sửa đổi: 2026-01-14 13:11:25
+
+    [File] data_3
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\GPUCache\data_3
+      Kích thước: 8.00 KB
+      Sửa đổi: 2026-01-14 13:11:25
+
+    [File] index
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\GPUCache\index
+      Kích thước: 256.36 KB
+      Sửa đổi: 2026-01-14 13:11:24
+
+  [File] heavy_ad_intervention_opt_out.db
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\heavy_ad_intervention_opt_out.db
+    Kích thước: 16.00 KB
+    Sửa đổi: 2026-01-14 13:11:29
+
+  [File] heavy_ad_intervention_opt_out.db-journal
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\heavy_ad_intervention_opt_out.db-journal
+    Kích thước: 0.00 B
+    Sửa đổi: 2026-01-14 13:11:29
+
+  [File] History
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\History
+    Kích thước: 160.00 KB
+    Sửa đổi: 2026-01-14 13:15:42
+
+  [File] History-journal
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\History-journal
+    Kích thước: 0.00 B
+    Sửa đổi: 2026-01-14 13:15:42
+
+  [Folder] Local Extension Settings
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Local Extension Settings
+    Sửa đổi: 2026-01-14 13:12:08
+
+    [Folder] ghbmnnjooekpmoecnnnilnnbdlolhkhi
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Local Extension Settings\ghbmnnjooekpmoecnnnilnnbdlolhkhi
+      Sửa đổi: 2026-01-14 13:12:08
+
+      [File] 000003.log
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Local Extension Settings\ghbmnnjooekpmoecnnnilnnbdlolhkhi\000003.log
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:12:08
+
+      [File] CURRENT
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Local Extension Settings\ghbmnnjooekpmoecnnnilnnbdlolhkhi\CURRENT
+        Kích thước: 16.00 B
+        Sửa đổi: 2026-01-14 13:12:08
+
+      [File] LOCK
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Local Extension Settings\ghbmnnjooekpmoecnnnilnnbdlolhkhi\LOCK
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:12:08
+
+      [File] LOG
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Local Extension Settings\ghbmnnjooekpmoecnnnilnnbdlolhkhi\LOG
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:12:08
+
+      [File] MANIFEST-000001
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Local Extension Settings\ghbmnnjooekpmoecnnnilnnbdlolhkhi\MANIFEST-000001
+        Kích thước: 41.00 B
+        Sửa đổi: 2026-01-14 13:12:08
+
+  [Folder] Local Storage
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Local Storage
+    Sửa đổi: 2026-01-14 13:11:24
+
+    [Folder] leveldb
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Local Storage\leveldb
+      Sửa đổi: 2026-01-14 13:11:25
+
+      [File] 000003.log
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Local Storage\leveldb\000003.log
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:25
+
+      [File] CURRENT
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Local Storage\leveldb\CURRENT
+        Kích thước: 16.00 B
+        Sửa đổi: 2026-01-14 13:11:25
+
+      [File] LOCK
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Local Storage\leveldb\LOCK
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:24
+
+      [File] LOG
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Local Storage\leveldb\LOG
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:24
+
+      [File] MANIFEST-000001
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Local Storage\leveldb\MANIFEST-000001
+        Kích thước: 41.00 B
+        Sửa đổi: 2026-01-14 13:11:24
+
+  [File] LOCK
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\LOCK
+    Kích thước: 0.00 B
+    Sửa đổi: 2026-01-14 13:11:24
+
+  [File] LOG
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\LOG
+    Kích thước: 0.00 B
+    Sửa đổi: 2026-01-14 13:11:24
+
+  [File] Login Data
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Login Data
+    Kích thước: 40.00 KB
+    Sửa đổi: 2026-01-14 13:11:23
+
+  [File] Login Data For Account
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Login Data For Account
+    Kích thước: 40.00 KB
+    Sửa đổi: 2026-01-14 13:11:23
+
+  [File] Login Data For Account-journal
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Login Data For Account-journal
+    Kích thước: 0.00 B
+    Sửa đổi: 2026-01-14 13:11:23
+
+  [File] Login Data-journal
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Login Data-journal
+    Kích thước: 0.00 B
+    Sửa đổi: 2026-01-14 13:11:23
+
+  [Folder] Network
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Network
+    Sửa đổi: 2026-01-14 13:42:30
+
+    [File] Cookies
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Network\Cookies
+      Kích thước: 20.00 KB
+      Sửa đổi: 2026-01-14 13:15:59
+
+    [File] Cookies-journal
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Network\Cookies-journal
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:15:59
+
+    [File] Device Bound Sessions
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Network\Device Bound Sessions
+      Kích thước: 20.00 KB
+      Sửa đổi: 2026-01-14 13:11:25
+
+    [File] Device Bound Sessions-journal
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Network\Device Bound Sessions-journal
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:25
+
+    [File] Network Persistent State
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Network\Network Persistent State
+      Kích thước: 5.01 KB
+      Sửa đổi: 2026-01-14 13:42:29
+
+    [File] NetworkDataMigrated
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Network\NetworkDataMigrated
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:23
+
+    [File] Reporting and NEL
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Network\Reporting and NEL
+      Kích thước: 36.00 KB
+      Sửa đổi: 2026-01-14 13:25:42
+
+    [File] Reporting and NEL-journal
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Network\Reporting and NEL-journal
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:25:42
+
+    [File] TransportSecurity
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Network\TransportSecurity
+      Kích thước: 688.00 B
+      Sửa đổi: 2026-01-14 13:21:28
+
+    [File] Trust Tokens
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Network\Trust Tokens
+      Kích thước: 36.00 KB
+      Sửa đổi: 2026-01-14 13:11:25
+
+    [File] Trust Tokens-journal
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Network\Trust Tokens-journal
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:25
+
+  [File] Network Action Predictor
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Network Action Predictor
+    Kích thước: 52.00 KB
+    Sửa đổi: 2026-01-14 13:11:51
+
+  [File] Network Action Predictor-journal
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Network Action Predictor-journal
+    Kích thước: 0.00 B
+    Sửa đổi: 2026-01-14 13:11:51
+
+  [Folder] optimization_guide_hint_cache_store
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\optimization_guide_hint_cache_store
+    Sửa đổi: 2026-01-14 13:11:51
+
+    [File] LOCK
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\optimization_guide_hint_cache_store\LOCK
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:51
+
+    [File] LOG
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\optimization_guide_hint_cache_store\LOG
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:51
+
+  [Folder] parcel_tracking_db
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\parcel_tracking_db
+    Sửa đổi: 2026-01-14 13:11:24
+
+    [File] LOCK
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\parcel_tracking_db\LOCK
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:24
+
+    [File] LOG
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\parcel_tracking_db\LOG
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:24
+
+  [File] passkey_enclave_state
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\passkey_enclave_state
+    Kích thước: 66.00 B
+    Sửa đổi: 2026-01-14 13:15:23
+
+  [Folder] PersistentOriginTrials
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\PersistentOriginTrials
+    Sửa đổi: 2026-01-14 13:11:23
+
+    [File] LOCK
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\PersistentOriginTrials\LOCK
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:23
+
+    [File] LOG
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\PersistentOriginTrials\LOG
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:23
+
+  [File] Preferences
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Preferences
+    Kích thước: 21.12 KB
+    Sửa đổi: 2026-01-14 13:15:39
+
+  [File] PreferredApps
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\PreferredApps
+    Kích thước: 33.00 B
+    Sửa đổi: 2026-01-14 13:11:51
+
+  [Folder] Safe Browsing Network
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Safe Browsing Network
+    Sửa đổi: 2026-01-14 13:11:25
+
+    [File] NetworkDataMigrated
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Safe Browsing Network\NetworkDataMigrated
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:23
+
+    [File] Safe Browsing Cookies
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Safe Browsing Network\Safe Browsing Cookies
+      Kích thước: 20.00 KB
+      Sửa đổi: 2026-01-14 13:11:25
+
+    [File] Safe Browsing Cookies-journal
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Safe Browsing Network\Safe Browsing Cookies-journal
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:25
+
+  [File] Secure Preferences
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Secure Preferences
+    Kích thước: 21.56 KB
+    Sửa đổi: 2026-01-14 13:15:21
+
+  [Folder] Segmentation Platform
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Segmentation Platform
+    Sửa đổi: 2026-01-14 13:11:24
+
+    [Folder] SegmentInfoDB
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Segmentation Platform\SegmentInfoDB
+      Sửa đổi: 2026-01-14 13:11:24
+
+      [File] LOCK
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Segmentation Platform\SegmentInfoDB\LOCK
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:24
+
+      [File] LOG
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Segmentation Platform\SegmentInfoDB\LOG
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:24
+
+    [Folder] SignalDB
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Segmentation Platform\SignalDB
+      Sửa đổi: 2026-01-14 13:11:24
+
+      [File] LOCK
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Segmentation Platform\SignalDB\LOCK
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:24
+
+      [File] LOG
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Segmentation Platform\SignalDB\LOG
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:24
+
+    [Folder] SignalStorageConfigDB
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Segmentation Platform\SignalStorageConfigDB
+      Sửa đổi: 2026-01-14 13:11:24
+
+      [File] LOCK
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Segmentation Platform\SignalStorageConfigDB\LOCK
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:24
+
+      [File] LOG
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Segmentation Platform\SignalStorageConfigDB\LOG
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:24
+
+  [File] ServerCertificate
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\ServerCertificate
+    Kích thước: 20.00 KB
+    Sửa đổi: 2026-01-14 13:11:23
+
+  [File] ServerCertificate-journal
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\ServerCertificate-journal
+    Kích thước: 0.00 B
+    Sửa đổi: 2026-01-14 13:11:23
+
+  [Folder] Service Worker
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Service Worker
+    Sửa đổi: 2026-01-14 13:11:24
+
+    [Folder] Database
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Service Worker\Database
+      Sửa đổi: 2026-01-14 13:11:24
+
+      [File] 000003.log
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Service Worker\Database\000003.log
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:24
+
+      [File] CURRENT
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Service Worker\Database\CURRENT
+        Kích thước: 16.00 B
+        Sửa đổi: 2026-01-14 13:11:24
+
+      [File] LOCK
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Service Worker\Database\LOCK
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:24
+
+      [File] LOG
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Service Worker\Database\LOG
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:24
+
+      [File] MANIFEST-000001
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Service Worker\Database\MANIFEST-000001
+        Kích thước: 41.00 B
+        Sửa đổi: 2026-01-14 13:11:24
+
+    [Folder] ScriptCache
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Service Worker\ScriptCache
+      Sửa đổi: 2026-01-14 13:12:08
+
+      [File] 2cc80dabc69f58b6_0
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Service Worker\ScriptCache\2cc80dabc69f58b6_0
+        Kích thước: 6.80 KB
+        Sửa đổi: 2026-01-14 13:11:24
+
+      [File] 2cc80dabc69f58b6_1
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Service Worker\ScriptCache\2cc80dabc69f58b6_1
+        Kích thước: 5.99 KB
+        Sửa đổi: 2026-01-14 13:11:31
+
+      [File] 4cb013792b196a35_0
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Service Worker\ScriptCache\4cb013792b196a35_0
+        Kích thước: 472.00 B
+        Sửa đổi: 2026-01-14 13:11:24
+
+      [File] ba23d8ecda68de77_0
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Service Worker\ScriptCache\ba23d8ecda68de77_0
+        Kích thước: 119.74 KB
+        Sửa đổi: 2026-01-14 13:12:08
+
+      [File] ba23d8ecda68de77_1
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Service Worker\ScriptCache\ba23d8ecda68de77_1
+        Kích thước: 303.73 KB
+        Sửa đổi: 2026-01-14 13:12:08
+
+      [File] f1cdccba37924bda_0
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Service Worker\ScriptCache\f1cdccba37924bda_0
+        Kích thước: 10.11 KB
+        Sửa đổi: 2026-01-14 13:11:30
+
+      [File] f1cdccba37924bda_1
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Service Worker\ScriptCache\f1cdccba37924bda_1
+        Kích thước: 7.06 KB
+        Sửa đổi: 2026-01-14 13:11:30
+
+      [File] index
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Service Worker\ScriptCache\index
+        Kích thước: 24.00 B
+        Sửa đổi: 2026-01-14 13:11:24
+
+      [Folder] index-dir
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Service Worker\ScriptCache\index-dir
+        Sửa đổi: 2026-01-14 13:12:28
+
+        [File] the-real-index
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Service Worker\ScriptCache\index-dir\the-real-index
+          Kích thước: 144.00 B
+          Sửa đổi: 2026-01-14 13:12:28
+
+  [Folder] Session Storage
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Session Storage
+    Sửa đổi: 2026-01-14 13:11:32
+
+    [File] 000003.log
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Session Storage\000003.log
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:32
+
+    [File] CURRENT
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Session Storage\CURRENT
+      Kích thước: 16.00 B
+      Sửa đổi: 2026-01-14 13:11:32
+
+    [File] LOCK
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Session Storage\LOCK
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:32
+
+    [File] LOG
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Session Storage\LOG
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:32
+
+    [File] MANIFEST-000001
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Session Storage\MANIFEST-000001
+      Kích thước: 41.00 B
+      Sửa đổi: 2026-01-14 13:11:32
+
+  [Folder] Sessions
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Sessions
+    Sửa đổi: 2026-01-14 13:11:34
+
+    [File] Session_13412869894453143
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Sessions\Session_13412869894453143
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:34
+
+  [Folder] Shared Dictionary
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Shared Dictionary
+    Sửa đổi: 2026-01-14 13:11:25
+
+    [Folder] cache
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Shared Dictionary\cache
+      Sửa đổi: 2026-01-14 13:11:25
+
+      [File] index
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Shared Dictionary\cache\index
+        Kích thước: 24.00 B
+        Sửa đổi: 2026-01-14 13:11:25
+
+      [Folder] index-dir
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Shared Dictionary\cache\index-dir
+        Sửa đổi: 2026-01-14 13:11:25
+
+        [File] the-real-index
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Shared Dictionary\cache\index-dir\the-real-index
+          Kích thước: 48.00 B
+          Sửa đổi: 2026-01-14 13:11:25
+
+    [File] db
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Shared Dictionary\db
+      Kích thước: 44.00 KB
+      Sửa đổi: 2026-01-14 13:11:25
+
+    [File] db-journal
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Shared Dictionary\db-journal
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:25
+
+  [File] SharedStorage
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\SharedStorage
+    Kích thước: 4.00 KB
+    Sửa đổi: 2026-01-14 13:11:24
+
+  [File] SharedStorage-wal
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\SharedStorage-wal
+    Kích thước: 0.00 B
+    Sửa đổi: 2026-01-14 13:11:25
+
+  [Folder] shared_proto_db
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\shared_proto_db
+    Sửa đổi: 2026-01-14 13:11:25
+
+    [File] 000003.log
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\shared_proto_db\000003.log
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:25
+
+    [File] CURRENT
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\shared_proto_db\CURRENT
+      Kích thước: 16.00 B
+      Sửa đổi: 2026-01-14 13:11:25
+
+    [File] LOCK
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\shared_proto_db\LOCK
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:25
+
+    [File] LOG
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\shared_proto_db\LOG
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:25
+
+    [File] MANIFEST-000001
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\shared_proto_db\MANIFEST-000001
+      Kích thước: 41.00 B
+      Sửa đổi: 2026-01-14 13:11:25
+
+    [Folder] metadata
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\shared_proto_db\metadata
+      Sửa đổi: 2026-01-14 13:11:25
+
+      [File] 000003.log
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\shared_proto_db\metadata\000003.log
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:25
+
+      [File] CURRENT
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\shared_proto_db\metadata\CURRENT
+        Kích thước: 16.00 B
+        Sửa đổi: 2026-01-14 13:11:25
+
+      [File] LOCK
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\shared_proto_db\metadata\LOCK
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:24
+
+      [File] LOG
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\shared_proto_db\metadata\LOG
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:24
+
+      [File] MANIFEST-000001
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\shared_proto_db\metadata\MANIFEST-000001
+        Kích thước: 41.00 B
+        Sửa đổi: 2026-01-14 13:11:24
+
+  [File] Shortcuts
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Shortcuts
+    Kích thước: 20.00 KB
+    Sửa đổi: 2026-01-14 13:11:51
+
+  [File] Shortcuts-journal
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Shortcuts-journal
+    Kích thước: 0.00 B
+    Sửa đổi: 2026-01-14 13:11:51
+
+  [Folder] Site Characteristics Database
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Site Characteristics Database
+    Sửa đổi: 2026-01-14 13:11:24
+
+    [File] 000003.log
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Site Characteristics Database\000003.log
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:24
+
+    [File] CURRENT
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Site Characteristics Database\CURRENT
+      Kích thước: 16.00 B
+      Sửa đổi: 2026-01-14 13:11:24
+
+    [File] LOCK
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Site Characteristics Database\LOCK
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:23
+
+    [File] LOG
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Site Characteristics Database\LOG
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:11:23
+
+    [File] MANIFEST-000001
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Site Characteristics Database\MANIFEST-000001
+      Kích thước: 41.00 B
+      Sửa đổi: 2026-01-14 13:11:23
+
+  [Folder] Storage
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Storage
+    Sửa đổi: 2026-01-14 13:11:57
+
+    [Folder] ext
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Storage\ext
+      Sửa đổi: 2026-01-14 13:11:57
+
+      [Folder] nmmhkkegccagdldgiimedpiccmgmieda
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Storage\ext\nmmhkkegccagdldgiimedpiccmgmieda
+        Sửa đổi: 2026-01-14 13:11:57
+
+        [Folder] def
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Storage\ext\nmmhkkegccagdldgiimedpiccmgmieda\def
+          Sửa đổi: 2026-01-14 13:13:57
+
+          [Folder] Cache
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Storage\ext\nmmhkkegccagdldgiimedpiccmgmieda\def\Cache
+            Sửa đổi: 2026-01-14 13:11:57
+
+          [Folder] Code Cache
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Storage\ext\nmmhkkegccagdldgiimedpiccmgmieda\def\Code Cache
+            Sửa đổi: 2026-01-14 13:11:57
+
+          [Folder] DawnGraphiteCache
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Storage\ext\nmmhkkegccagdldgiimedpiccmgmieda\def\DawnGraphiteCache
+            Sửa đổi: 2026-01-14 13:11:57
+
+          [Folder] DawnWebGPUCache
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Storage\ext\nmmhkkegccagdldgiimedpiccmgmieda\def\DawnWebGPUCache
+            Sửa đổi: 2026-01-14 13:11:57
+
+          [Folder] GPUCache
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Storage\ext\nmmhkkegccagdldgiimedpiccmgmieda\def\GPUCache
+            Sửa đổi: 2026-01-14 13:11:57
+
+          [Folder] Local Storage
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Storage\ext\nmmhkkegccagdldgiimedpiccmgmieda\def\Local Storage
+            Sửa đổi: 2026-01-14 13:11:57
+
+          [Folder] Network
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Storage\ext\nmmhkkegccagdldgiimedpiccmgmieda\def\Network
+            Sửa đổi: 2026-01-14 13:12:08
+
+          [Folder] Session Storage
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Storage\ext\nmmhkkegccagdldgiimedpiccmgmieda\def\Session Storage
+            Sửa đổi: 2026-01-14 13:12:13
+
+          [Folder] Shared Dictionary
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Storage\ext\nmmhkkegccagdldgiimedpiccmgmieda\def\Shared Dictionary
+            Sửa đổi: 2026-01-14 13:11:57
+
+          [File] SharedStorage
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Storage\ext\nmmhkkegccagdldgiimedpiccmgmieda\def\SharedStorage
+            Kích thước: 4.00 KB
+            Sửa đổi: 2026-01-14 13:13:57
+
+          [File] SharedStorage-wal
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Storage\ext\nmmhkkegccagdldgiimedpiccmgmieda\def\SharedStorage-wal
+            Kích thước: 0.00 B
+            Sửa đổi: 2026-01-14 13:13:57
+
+  [Folder] Sync Data
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Sync Data
+    Sửa đổi: 2026-01-14 13:11:23
+
+    [Folder] LevelDB
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Sync Data\LevelDB
+      Sửa đổi: 2026-01-14 13:11:24
+
+      [File] 000003.log
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Sync Data\LevelDB\000003.log
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:24
+
+      [File] CURRENT
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Sync Data\LevelDB\CURRENT
+        Kích thước: 16.00 B
+        Sửa đổi: 2026-01-14 13:11:23
+
+      [File] LOCK
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Sync Data\LevelDB\LOCK
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:23
+
+      [File] LOG
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Sync Data\LevelDB\LOG
+        Kích thước: 0.00 B
+        Sửa đổi: 2026-01-14 13:11:23
+
+      [File] MANIFEST-000001
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Sync Data\LevelDB\MANIFEST-000001
+        Kích thước: 41.00 B
+        Sửa đổi: 2026-01-14 13:11:23
+
+  [File] Top Sites
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Top Sites
+    Kích thước: 20.00 KB
+    Sửa đổi: 2026-01-14 13:11:24
+
+  [File] Top Sites-journal
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Top Sites-journal
+    Kích thước: 0.00 B
+    Sửa đổi: 2026-01-14 13:11:24
+
+  [File] trusted_vault.pb
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\trusted_vault.pb
+    Kích thước: 84.00 B
+    Sửa đổi: 2026-01-14 13:11:27
+
+  [Folder] Web Applications
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications
+    Sửa đổi: 2026-01-14 13:11:36
+
+    [Folder] Manifest Resources
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources
+      Sửa đổi: 2026-01-14 13:15:32
+
+      [Folder] aghbiahbpaijignceidepookljebhfak
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\aghbiahbpaijignceidepookljebhfak
+        Sửa đổi: 2026-01-14 13:11:48
+
+        [Folder] Icons
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\aghbiahbpaijignceidepookljebhfak\Icons
+          Sửa đổi: 2026-01-14 13:11:48
+
+          [File] 128.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\aghbiahbpaijignceidepookljebhfak\Icons\128.png
+            Kích thước: 8.15 KB
+            Sửa đổi: 2026-01-14 13:11:48
+
+          [File] 192.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\aghbiahbpaijignceidepookljebhfak\Icons\192.png
+            Kích thước: 5.39 KB
+            Sửa đổi: 2026-01-14 13:11:48
+
+          [File] 256.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\aghbiahbpaijignceidepookljebhfak\Icons\256.png
+            Kích thước: 20.04 KB
+            Sửa đổi: 2026-01-14 13:11:48
+
+          [File] 32.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\aghbiahbpaijignceidepookljebhfak\Icons\32.png
+            Kích thước: 1.85 KB
+            Sửa đổi: 2026-01-14 13:11:48
+
+          [File] 48.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\aghbiahbpaijignceidepookljebhfak\Icons\48.png
+            Kích thước: 2.91 KB
+            Sửa đổi: 2026-01-14 13:11:48
+
+          [File] 64.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\aghbiahbpaijignceidepookljebhfak\Icons\64.png
+            Kích thước: 3.88 KB
+            Sửa đổi: 2026-01-14 13:11:48
+
+          [File] 96.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\aghbiahbpaijignceidepookljebhfak\Icons\96.png
+            Kích thước: 5.91 KB
+            Sửa đổi: 2026-01-14 13:11:48
+
+        [Folder] Icons Maskable
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\aghbiahbpaijignceidepookljebhfak\Icons Maskable
+          Sửa đổi: 2026-01-14 13:11:48
+
+        [Folder] Icons Monochrome
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\aghbiahbpaijignceidepookljebhfak\Icons Monochrome
+          Sửa đổi: 2026-01-14 13:11:48
+
+        [Folder] Trusted Icons
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\aghbiahbpaijignceidepookljebhfak\Trusted Icons
+          Sửa đổi: 2026-01-14 13:11:48
+
+          [Folder] Icons
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\aghbiahbpaijignceidepookljebhfak\Trusted Icons\Icons
+            Sửa đổi: 2026-01-14 13:11:48
+
+          [Folder] Icons Maskable
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\aghbiahbpaijignceidepookljebhfak\Trusted Icons\Icons Maskable
+            Sửa đổi: 2026-01-14 13:11:48
+
+          [Folder] Icons Monochrome
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\aghbiahbpaijignceidepookljebhfak\Trusted Icons\Icons Monochrome
+            Sửa đổi: 2026-01-14 13:11:48
+
+      [Folder] agimnkijcaahngcdmfeangaknmldooml
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\agimnkijcaahngcdmfeangaknmldooml
+        Sửa đổi: 2026-01-14 13:11:50
+
+        [Folder] Icons
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\agimnkijcaahngcdmfeangaknmldooml\Icons
+          Sửa đổi: 2026-01-14 13:11:50
+
+          [File] 128.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\agimnkijcaahngcdmfeangaknmldooml\Icons\128.png
+            Kích thước: 10.12 KB
+            Sửa đổi: 2026-01-14 13:11:50
+
+          [File] 192.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\agimnkijcaahngcdmfeangaknmldooml\Icons\192.png
+            Kích thước: 6.91 KB
+            Sửa đổi: 2026-01-14 13:11:50
+
+          [File] 256.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\agimnkijcaahngcdmfeangaknmldooml\Icons\256.png
+            Kích thước: 25.76 KB
+            Sửa đổi: 2026-01-14 13:11:50
+
+          [File] 32.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\agimnkijcaahngcdmfeangaknmldooml\Icons\32.png
+            Kích thước: 1.54 KB
+            Sửa đổi: 2026-01-14 13:11:49
+
+          [File] 48.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\agimnkijcaahngcdmfeangaknmldooml\Icons\48.png
+            Kích thước: 2.51 KB
+            Sửa đổi: 2026-01-14 13:11:49
+
+          [File] 64.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\agimnkijcaahngcdmfeangaknmldooml\Icons\64.png
+            Kích thước: 3.85 KB
+            Sửa đổi: 2026-01-14 13:11:49
+
+          [File] 96.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\agimnkijcaahngcdmfeangaknmldooml\Icons\96.png
+            Kích thước: 6.87 KB
+            Sửa đổi: 2026-01-14 13:11:50
+
+        [Folder] Icons Maskable
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\agimnkijcaahngcdmfeangaknmldooml\Icons Maskable
+          Sửa đổi: 2026-01-14 13:11:50
+
+        [Folder] Icons Monochrome
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\agimnkijcaahngcdmfeangaknmldooml\Icons Monochrome
+          Sửa đổi: 2026-01-14 13:11:50
+
+        [Folder] Trusted Icons
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\agimnkijcaahngcdmfeangaknmldooml\Trusted Icons
+          Sửa đổi: 2026-01-14 13:11:50
+
+          [Folder] Icons
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\agimnkijcaahngcdmfeangaknmldooml\Trusted Icons\Icons
+            Sửa đổi: 2026-01-14 13:11:50
+
+          [Folder] Icons Maskable
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\agimnkijcaahngcdmfeangaknmldooml\Trusted Icons\Icons Maskable
+            Sửa đổi: 2026-01-14 13:11:50
+
+          [Folder] Icons Monochrome
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\agimnkijcaahngcdmfeangaknmldooml\Trusted Icons\Icons Monochrome
+            Sửa đổi: 2026-01-14 13:11:50
+
+      [Folder] fhihpiojkbmbpdjeoajapmgkhlnakfjf
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fhihpiojkbmbpdjeoajapmgkhlnakfjf
+        Sửa đổi: 2026-01-14 13:11:49
+
+        [Folder] Icons
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fhihpiojkbmbpdjeoajapmgkhlnakfjf\Icons
+          Sửa đổi: 2026-01-14 13:11:49
+
+          [File] 128.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fhihpiojkbmbpdjeoajapmgkhlnakfjf\Icons\128.png
+            Kích thước: 2.27 KB
+            Sửa đổi: 2026-01-14 13:11:49
+
+          [File] 192.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fhihpiojkbmbpdjeoajapmgkhlnakfjf\Icons\192.png
+            Kích thước: 1.25 KB
+            Sửa đổi: 2026-01-14 13:11:49
+
+          [File] 256.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fhihpiojkbmbpdjeoajapmgkhlnakfjf\Icons\256.png
+            Kích thước: 5.17 KB
+            Sửa đổi: 2026-01-14 13:11:49
+
+          [File] 32.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fhihpiojkbmbpdjeoajapmgkhlnakfjf\Icons\32.png
+            Kích thước: 1.04 KB
+            Sửa đổi: 2026-01-14 13:11:49
+
+          [File] 48.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fhihpiojkbmbpdjeoajapmgkhlnakfjf\Icons\48.png
+            Kích thước: 1.37 KB
+            Sửa đổi: 2026-01-14 13:11:49
+
+          [File] 64.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fhihpiojkbmbpdjeoajapmgkhlnakfjf\Icons\64.png
+            Kích thước: 1.49 KB
+            Sửa đổi: 2026-01-14 13:11:49
+
+          [File] 96.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fhihpiojkbmbpdjeoajapmgkhlnakfjf\Icons\96.png
+            Kích thước: 1.85 KB
+            Sửa đổi: 2026-01-14 13:11:49
+
+        [Folder] Icons Maskable
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fhihpiojkbmbpdjeoajapmgkhlnakfjf\Icons Maskable
+          Sửa đổi: 2026-01-14 13:11:49
+
+        [Folder] Icons Monochrome
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fhihpiojkbmbpdjeoajapmgkhlnakfjf\Icons Monochrome
+          Sửa đổi: 2026-01-14 13:11:49
+
+        [Folder] Trusted Icons
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fhihpiojkbmbpdjeoajapmgkhlnakfjf\Trusted Icons
+          Sửa đổi: 2026-01-14 13:11:49
+
+          [Folder] Icons
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fhihpiojkbmbpdjeoajapmgkhlnakfjf\Trusted Icons\Icons
+            Sửa đổi: 2026-01-14 13:11:49
+
+          [Folder] Icons Maskable
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fhihpiojkbmbpdjeoajapmgkhlnakfjf\Trusted Icons\Icons Maskable
+            Sửa đổi: 2026-01-14 13:11:49
+
+          [Folder] Icons Monochrome
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fhihpiojkbmbpdjeoajapmgkhlnakfjf\Trusted Icons\Icons Monochrome
+            Sửa đổi: 2026-01-14 13:11:49
+
+      [Folder] fmgjjmmmlfnkbppncabfkddbjimcfncm
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fmgjjmmmlfnkbppncabfkddbjimcfncm
+        Sửa đổi: 2026-01-14 13:11:37
+
+        [Folder] Icons
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fmgjjmmmlfnkbppncabfkddbjimcfncm\Icons
+          Sửa đổi: 2026-01-14 13:11:37
+
+          [File] 128.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fmgjjmmmlfnkbppncabfkddbjimcfncm\Icons\128.png
+            Kích thước: 5.50 KB
+            Sửa đổi: 2026-01-14 13:11:36
+
+          [File] 192.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fmgjjmmmlfnkbppncabfkddbjimcfncm\Icons\192.png
+            Kích thước: 2.91 KB
+            Sửa đổi: 2026-01-14 13:11:36
+
+          [File] 256.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fmgjjmmmlfnkbppncabfkddbjimcfncm\Icons\256.png
+            Kích thước: 12.73 KB
+            Sửa đổi: 2026-01-14 13:11:37
+
+          [File] 32.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fmgjjmmmlfnkbppncabfkddbjimcfncm\Icons\32.png
+            Kích thước: 1.58 KB
+            Sửa đổi: 2026-01-14 13:11:36
+
+          [File] 48.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fmgjjmmmlfnkbppncabfkddbjimcfncm\Icons\48.png
+            Kích thước: 2.42 KB
+            Sửa đổi: 2026-01-14 13:11:36
+
+          [File] 64.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fmgjjmmmlfnkbppncabfkddbjimcfncm\Icons\64.png
+            Kích thước: 3.04 KB
+            Sửa đổi: 2026-01-14 13:11:36
+
+          [File] 96.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fmgjjmmmlfnkbppncabfkddbjimcfncm\Icons\96.png
+            Kích thước: 3.96 KB
+            Sửa đổi: 2026-01-14 13:11:36
+
+        [Folder] Icons Maskable
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fmgjjmmmlfnkbppncabfkddbjimcfncm\Icons Maskable
+          Sửa đổi: 2026-01-14 13:11:37
+
+        [Folder] Icons Monochrome
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fmgjjmmmlfnkbppncabfkddbjimcfncm\Icons Monochrome
+          Sửa đổi: 2026-01-14 13:11:37
+
+        [Folder] Trusted Icons
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fmgjjmmmlfnkbppncabfkddbjimcfncm\Trusted Icons
+          Sửa đổi: 2026-01-14 13:11:37
+
+          [Folder] Icons
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fmgjjmmmlfnkbppncabfkddbjimcfncm\Trusted Icons\Icons
+            Sửa đổi: 2026-01-14 13:11:37
+
+          [Folder] Icons Maskable
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fmgjjmmmlfnkbppncabfkddbjimcfncm\Trusted Icons\Icons Maskable
+            Sửa đổi: 2026-01-14 13:11:37
+
+          [Folder] Icons Monochrome
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\fmgjjmmmlfnkbppncabfkddbjimcfncm\Trusted Icons\Icons Monochrome
+            Sửa đổi: 2026-01-14 13:11:37
+
+      [Folder] kefjledonklijopmnomlcbpllchaibag
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\kefjledonklijopmnomlcbpllchaibag
+        Sửa đổi: 2026-01-14 13:11:49
+
+        [Folder] Icons
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\kefjledonklijopmnomlcbpllchaibag\Icons
+          Sửa đổi: 2026-01-14 13:11:49
+
+          [File] 128.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\kefjledonklijopmnomlcbpllchaibag\Icons\128.png
+            Kích thước: 1.95 KB
+            Sửa đổi: 2026-01-14 13:11:49
+
+          [File] 192.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\kefjledonklijopmnomlcbpllchaibag\Icons\192.png
+            Kích thước: 1.18 KB
+            Sửa đổi: 2026-01-14 13:11:49
+
+          [File] 256.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\kefjledonklijopmnomlcbpllchaibag\Icons\256.png
+            Kích thước: 4.14 KB
+            Sửa đổi: 2026-01-14 13:11:49
+
+          [File] 32.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\kefjledonklijopmnomlcbpllchaibag\Icons\32.png
+            Kích thước: 952.00 B
+            Sửa đổi: 2026-01-14 13:11:49
+
+          [File] 48.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\kefjledonklijopmnomlcbpllchaibag\Icons\48.png
+            Kích thước: 1.18 KB
+            Sửa đổi: 2026-01-14 13:11:49
+
+          [File] 64.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\kefjledonklijopmnomlcbpllchaibag\Icons\64.png
+            Kích thước: 1.34 KB
+            Sửa đổi: 2026-01-14 13:11:49
+
+          [File] 96.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\kefjledonklijopmnomlcbpllchaibag\Icons\96.png
+            Kích thước: 1.53 KB
+            Sửa đổi: 2026-01-14 13:11:49
+
+        [Folder] Icons Maskable
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\kefjledonklijopmnomlcbpllchaibag\Icons Maskable
+          Sửa đổi: 2026-01-14 13:11:49
+
+        [Folder] Icons Monochrome
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\kefjledonklijopmnomlcbpllchaibag\Icons Monochrome
+          Sửa đổi: 2026-01-14 13:11:49
+
+        [Folder] Trusted Icons
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\kefjledonklijopmnomlcbpllchaibag\Trusted Icons
+          Sửa đổi: 2026-01-14 13:11:49
+
+          [Folder] Icons
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\kefjledonklijopmnomlcbpllchaibag\Trusted Icons\Icons
+            Sửa đổi: 2026-01-14 13:11:49
+
+          [Folder] Icons Maskable
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\kefjledonklijopmnomlcbpllchaibag\Trusted Icons\Icons Maskable
+            Sửa đổi: 2026-01-14 13:11:49
+
+          [Folder] Icons Monochrome
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\kefjledonklijopmnomlcbpllchaibag\Trusted Icons\Icons Monochrome
+            Sửa đổi: 2026-01-14 13:11:49
+
+      [Folder] mdpkiolbdkhdjpekfbkbmhigcaggjagi
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mdpkiolbdkhdjpekfbkbmhigcaggjagi
+        Sửa đổi: 2026-01-14 13:15:32
+
+        [Folder] Icons
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mdpkiolbdkhdjpekfbkbmhigcaggjagi\Icons
+          Sửa đổi: 2026-01-14 13:15:32
+
+          [File] 128.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mdpkiolbdkhdjpekfbkbmhigcaggjagi\Icons\128.png
+            Kích thước: 3.38 KB
+            Sửa đổi: 2026-01-14 13:15:32
+
+          [File] 16.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mdpkiolbdkhdjpekfbkbmhigcaggjagi\Icons\16.png
+            Kích thước: 422.00 B
+            Sửa đổi: 2026-01-14 13:15:32
+
+          [File] 24.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mdpkiolbdkhdjpekfbkbmhigcaggjagi\Icons\24.png
+            Kích thước: 554.00 B
+            Sửa đổi: 2026-01-14 13:15:32
+
+          [File] 256.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mdpkiolbdkhdjpekfbkbmhigcaggjagi\Icons\256.png
+            Kích thước: 3.15 KB
+            Sửa đổi: 2026-01-14 13:15:32
+
+          [File] 32.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mdpkiolbdkhdjpekfbkbmhigcaggjagi\Icons\32.png
+            Kích thước: 752.00 B
+            Sửa đổi: 2026-01-14 13:15:32
+
+          [File] 48.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mdpkiolbdkhdjpekfbkbmhigcaggjagi\Icons\48.png
+            Kích thước: 1023.00 B
+            Sửa đổi: 2026-01-14 13:15:32
+
+          [File] 64.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mdpkiolbdkhdjpekfbkbmhigcaggjagi\Icons\64.png
+            Kích thước: 1.15 KB
+            Sửa đổi: 2026-01-14 13:15:32
+
+          [File] 96.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mdpkiolbdkhdjpekfbkbmhigcaggjagi\Icons\96.png
+            Kích thước: 2.81 KB
+            Sửa đổi: 2026-01-14 13:15:32
+
+        [Folder] Icons Maskable
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mdpkiolbdkhdjpekfbkbmhigcaggjagi\Icons Maskable
+          Sửa đổi: 2026-01-14 13:15:32
+
+        [Folder] Icons Monochrome
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mdpkiolbdkhdjpekfbkbmhigcaggjagi\Icons Monochrome
+          Sửa đổi: 2026-01-14 13:15:32
+
+        [Folder] Trusted Icons
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mdpkiolbdkhdjpekfbkbmhigcaggjagi\Trusted Icons
+          Sửa đổi: 2026-01-14 13:15:32
+
+          [Folder] Icons
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mdpkiolbdkhdjpekfbkbmhigcaggjagi\Trusted Icons\Icons
+            Sửa đổi: 2026-01-14 13:15:32
+
+          [Folder] Icons Maskable
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mdpkiolbdkhdjpekfbkbmhigcaggjagi\Trusted Icons\Icons Maskable
+            Sửa đổi: 2026-01-14 13:15:32
+
+          [Folder] Icons Monochrome
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mdpkiolbdkhdjpekfbkbmhigcaggjagi\Trusted Icons\Icons Monochrome
+            Sửa đổi: 2026-01-14 13:15:32
+
+      [Folder] mpnpojknpmmopombnjdcgaaiekajbnjb
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mpnpojknpmmopombnjdcgaaiekajbnjb
+        Sửa đổi: 2026-01-14 13:11:47
+
+        [Folder] Icons
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mpnpojknpmmopombnjdcgaaiekajbnjb\Icons
+          Sửa đổi: 2026-01-14 13:11:47
+
+          [File] 128.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mpnpojknpmmopombnjdcgaaiekajbnjb\Icons\128.png
+            Kích thước: 2.00 KB
+            Sửa đổi: 2026-01-14 13:11:47
+
+          [File] 192.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mpnpojknpmmopombnjdcgaaiekajbnjb\Icons\192.png
+            Kích thước: 1.20 KB
+            Sửa đổi: 2026-01-14 13:11:47
+
+          [File] 256.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mpnpojknpmmopombnjdcgaaiekajbnjb\Icons\256.png
+            Kích thước: 4.63 KB
+            Sửa đổi: 2026-01-14 13:11:47
+
+          [File] 32.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mpnpojknpmmopombnjdcgaaiekajbnjb\Icons\32.png
+            Kích thước: 960.00 B
+            Sửa đổi: 2026-01-14 13:11:46
+
+          [File] 48.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mpnpojknpmmopombnjdcgaaiekajbnjb\Icons\48.png
+            Kích thước: 1.09 KB
+            Sửa đổi: 2026-01-14 13:11:46
+
+          [File] 64.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mpnpojknpmmopombnjdcgaaiekajbnjb\Icons\64.png
+            Kích thước: 1.24 KB
+            Sửa đổi: 2026-01-14 13:11:47
+
+          [File] 96.png
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mpnpojknpmmopombnjdcgaaiekajbnjb\Icons\96.png
+            Kích thước: 1.49 KB
+            Sửa đổi: 2026-01-14 13:11:47
+
+        [Folder] Icons Maskable
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mpnpojknpmmopombnjdcgaaiekajbnjb\Icons Maskable
+          Sửa đổi: 2026-01-14 13:11:47
+
+        [Folder] Icons Monochrome
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mpnpojknpmmopombnjdcgaaiekajbnjb\Icons Monochrome
+          Sửa đổi: 2026-01-14 13:11:47
+
+        [Folder] Trusted Icons
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mpnpojknpmmopombnjdcgaaiekajbnjb\Trusted Icons
+          Sửa đổi: 2026-01-14 13:11:47
+
+          [Folder] Icons
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mpnpojknpmmopombnjdcgaaiekajbnjb\Trusted Icons\Icons
+            Sửa đổi: 2026-01-14 13:11:47
+
+          [Folder] Icons Maskable
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mpnpojknpmmopombnjdcgaaiekajbnjb\Trusted Icons\Icons Maskable
+            Sửa đổi: 2026-01-14 13:11:47
+
+          [Folder] Icons Monochrome
+            Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Manifest Resources\mpnpojknpmmopombnjdcgaaiekajbnjb\Trusted Icons\Icons Monochrome
+            Sửa đổi: 2026-01-14 13:11:47
+
+    [Folder] Temp
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Applications\Temp
+      Sửa đổi: 2026-01-14 13:15:32
+
+  [File] Web Data
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Data
+    Kích thước: 150.00 KB
+    Sửa đổi: 2026-01-14 13:11:29
+
+  [File] Web Data-journal
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\Web Data-journal
+    Kích thước: 0.00 B
+    Sửa đổi: 2026-01-14 13:11:29
+
+  [Folder] WebStorage
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\WebStorage
+    Sửa đổi: 2026-01-14 13:11:24
+
+    [File] QuotaManager
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\WebStorage\QuotaManager
+      Kích thước: 40.00 KB
+      Sửa đổi: 2026-01-14 13:12:38
+
+    [File] QuotaManager-journal
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Default\WebStorage\QuotaManager-journal
+      Kích thước: 0.00 B
+      Sửa đổi: 2026-01-14 13:12:38
+
+[Folder] extensions_crx_cache
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\extensions_crx_cache
+  Sửa đổi: 2026-01-14 13:11:35
+
+  [File] metadata.json
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\extensions_crx_cache\metadata.json
+    Kích thước: 13.00 B
+    Sửa đổi: 2026-01-14 13:11:35
+
+[Folder] FileTypePolicies
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\FileTypePolicies
+  Sửa đổi: 2026-01-14 13:11:23
+
+[File] First Run
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\First Run
+  Kích thước: 0.00 B
+  Sửa đổi: 2026-01-14 13:11:23
+
+[Folder] FirstPartySetsPreloaded
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\FirstPartySetsPreloaded
+  Sửa đổi: 2026-01-14 13:11:29
+
+[File] first_party_sets.db
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\first_party_sets.db
+  Kích thước: 48.00 KB
+  Sửa đổi: 2026-01-14 13:11:52
+
+[File] first_party_sets.db-journal
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\first_party_sets.db-journal
+  Kích thước: 0.00 B
+  Sửa đổi: 2026-01-14 13:11:52
+
+[Folder] GraphiteDawnCache
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\GraphiteDawnCache
+  Sửa đổi: 2026-01-14 13:11:27
+
+  [File] data_0
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\GraphiteDawnCache\data_0
+    Kích thước: 8.00 KB
+    Sửa đổi: 2026-01-14 13:11:27
+
+  [File] data_1
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\GraphiteDawnCache\data_1
+    Kích thước: 264.00 KB
+    Sửa đổi: 2026-01-14 13:11:27
+
+  [File] data_2
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\GraphiteDawnCache\data_2
+    Kích thước: 8.00 KB
+    Sửa đổi: 2026-01-14 13:11:27
+
+  [File] data_3
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\GraphiteDawnCache\data_3
+    Kích thước: 8.00 KB
+    Sửa đổi: 2026-01-14 13:11:27
+
+  [File] index
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\GraphiteDawnCache\index
+    Kích thước: 256.36 KB
+    Sửa đổi: 2026-01-14 13:11:27
+
+[Folder] GrShaderCache
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\GrShaderCache
+  Sửa đổi: 2026-01-14 13:11:27
+
+  [File] data_0
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\GrShaderCache\data_0
+    Kích thước: 8.00 KB
+    Sửa đổi: 2026-01-14 13:11:27
+
+  [File] data_1
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\GrShaderCache\data_1
+    Kích thước: 264.00 KB
+    Sửa đổi: 2026-01-14 13:11:27
+
+  [File] data_2
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\GrShaderCache\data_2
+    Kích thước: 8.00 KB
+    Sửa đổi: 2026-01-14 13:11:27
+
+  [File] data_3
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\GrShaderCache\data_3
+    Kích thước: 8.00 KB
+    Sửa đổi: 2026-01-14 13:11:27
+
+  [File] index
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\GrShaderCache\index
+    Kích thước: 256.36 KB
+    Sửa đổi: 2026-01-14 13:11:26
+
+[Folder] hyphen-data
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\hyphen-data
+  Sửa đổi: 2026-01-14 13:11:23
+
+[File] Last Browser
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Last Browser
+  Kích thước: 132.00 B
+  Sửa đổi: 2026-01-14 13:11:31
+
+[File] Last Version
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Last Version
+  Kích thước: 13.00 B
+  Sửa đổi: 2026-01-14 13:11:23
+
+[File] Local State
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Local State
+  Kích thước: 426.76 KB
+  Sửa đổi: 2026-01-14 13:42:33
+
+[File] lockfile
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\lockfile
+  Kích thước: 0.00 B
+  Sửa đổi: 2026-01-14 13:11:22
+
+[Folder] MediaFoundationWidevineCdm
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\MediaFoundationWidevineCdm
+  Sửa đổi: 2026-01-14 13:11:23
+
+  [Folder] x64
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\MediaFoundationWidevineCdm\x64
+    Sửa đổi: 2026-01-14 13:11:23
+
+[Folder] MEIPreload
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\MEIPreload
+  Sửa đổi: 2026-01-14 13:11:24
+
+[Folder] OnDeviceHeadSuggestModel
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\OnDeviceHeadSuggestModel
+  Sửa đổi: 2026-01-14 13:11:23
+
+[Folder] OpenCookieDatabase
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\OpenCookieDatabase
+  Sửa đổi: 2026-01-14 13:11:23
+
+[Folder] OptimizationHints
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\OptimizationHints
+  Sửa đổi: 2026-01-14 13:11:23
+
+[Folder] optimization_guide_model_store
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store
+  Sửa đổi: 2026-01-14 13:12:23
+
+  [Folder] 13
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\13
+    Sửa đổi: 2026-01-14 13:12:00
+
+    [Folder] E6DC4029A1E4B4C1
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\13\E6DC4029A1E4B4C1
+      Sửa đổi: 2026-01-14 13:12:00
+
+      [Folder] DC5FE507484B7BF3
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\13\E6DC4029A1E4B4C1\DC5FE507484B7BF3
+        Sửa đổi: 2026-01-14 13:12:00
+
+        [File] model-info.pb
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\13\E6DC4029A1E4B4C1\DC5FE507484B7BF3\model-info.pb
+          Kích thước: 10.00 B
+          Sửa đổi: 2026-01-14 13:12:00
+
+        [File] model.tflite
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\13\E6DC4029A1E4B4C1\DC5FE507484B7BF3\model.tflite
+          Kích thước: 1.16 MB
+          Sửa đổi: 2023-01-17 15:53:22
+
+  [Folder] 15
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\15
+    Sửa đổi: 2026-01-14 13:12:00
+
+    [Folder] E6DC4029A1E4B4C1
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\15\E6DC4029A1E4B4C1
+      Sửa đổi: 2026-01-14 13:12:00
+
+      [Folder] 8F5C1D5C35DA5E9D
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\15\E6DC4029A1E4B4C1\8F5C1D5C35DA5E9D
+        Sửa đổi: 2026-01-14 13:12:00
+
+        [File] model-info.pb
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\15\E6DC4029A1E4B4C1\8F5C1D5C35DA5E9D\model-info.pb
+          Kích thước: 165.00 B
+          Sửa đổi: 2026-01-14 13:12:01
+
+        [File] model.tflite
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\15\E6DC4029A1E4B4C1\8F5C1D5C35DA5E9D\model.tflite
+          Kích thước: 2.61 MB
+          Sửa đổi: 1980-01-01 00:00:00
+
+        [File] override_list.pb.gz
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\15\E6DC4029A1E4B4C1\8F5C1D5C35DA5E9D\override_list.pb.gz
+          Kích thước: 456.89 KB
+          Sửa đổi: 1980-01-01 00:00:00
+
+        [File] VERSION.txt
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\15\E6DC4029A1E4B4C1\8F5C1D5C35DA5E9D\VERSION.txt
+          Kích thước: 106.00 B
+          Sửa đổi: 1980-01-01 00:00:00
+
+  [Folder] 2
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\2
+    Sửa đổi: 2026-01-14 13:11:58
+
+    [Folder] E6DC4029A1E4B4C1
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\2\E6DC4029A1E4B4C1
+      Sửa đổi: 2026-01-14 13:11:58
+
+      [Folder] E30A3C521C7CF926
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\2\E6DC4029A1E4B4C1\E30A3C521C7CF926
+        Sửa đổi: 2026-01-14 13:11:59
+
+        [File] model-info.pb
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\2\E6DC4029A1E4B4C1\E30A3C521C7CF926\model-info.pb
+          Kích thước: 12.00 B
+          Sửa đổi: 2026-01-14 13:12:00
+
+        [File] model.tflite
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\2\E6DC4029A1E4B4C1\E30A3C521C7CF926\model.tflite
+          Kích thước: 382.86 KB
+          Sửa đổi: 2023-03-20 06:01:58
+
+  [Folder] 20
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\20
+    Sửa đổi: 2026-01-14 13:12:00
+
+    [Folder] E6DC4029A1E4B4C1
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\20\E6DC4029A1E4B4C1
+      Sửa đổi: 2026-01-14 13:12:00
+
+      [Folder] 338CB9C85E9B1B3D
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\20\E6DC4029A1E4B4C1\338CB9C85E9B1B3D
+        Sửa đổi: 2026-01-14 13:12:01
+
+        [File] model-info.pb
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\20\E6DC4029A1E4B4C1\338CB9C85E9B1B3D\model-info.pb
+          Kích thước: 164.00 B
+          Sửa đổi: 2026-01-14 13:12:01
+
+        [File] model.tflite
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\20\E6DC4029A1E4B4C1\338CB9C85E9B1B3D\model.tflite
+          Kích thước: 29.58 KB
+          Sửa đổi: 1980-01-01 00:00:00
+
+  [Folder] 24
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\24
+    Sửa đổi: 2026-01-14 13:12:06
+
+    [Folder] E6DC4029A1E4B4C1
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\24\E6DC4029A1E4B4C1
+      Sửa đổi: 2026-01-14 13:12:06
+
+      [Folder] 9338EB622DA9C358
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\24\E6DC4029A1E4B4C1\9338EB622DA9C358
+        Sửa đổi: 2026-01-14 13:12:06
+
+        [File] enus_denylist_encoded_241007.txt
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\24\E6DC4029A1E4B4C1\9338EB622DA9C358\enus_denylist_encoded_241007.txt
+          Kích thước: 7.81 KB
+          Sửa đổi: 1980-01-01 00:00:00
+
+        [File] model-info.pb
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\24\E6DC4029A1E4B4C1\9338EB622DA9C358\model-info.pb
+          Kích thước: 176.00 B
+          Sửa đổi: 2026-01-14 13:12:06
+
+        [File] model.tflite
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\24\E6DC4029A1E4B4C1\9338EB622DA9C358\model.tflite
+          Kích thước: 4.39 MB
+          Sửa đổi: 1980-01-01 00:00:00
+
+        [File] vocab_en-us.txt
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\24\E6DC4029A1E4B4C1\9338EB622DA9C358\vocab_en-us.txt
+          Kích thước: 1008.00 B
+          Sửa đổi: 1980-01-01 00:00:00
+
+  [Folder] 25
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\25
+    Sửa đổi: 2026-01-14 13:12:05
+
+    [Folder] E6DC4029A1E4B4C1
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\25\E6DC4029A1E4B4C1
+      Sửa đổi: 2026-01-14 13:12:05
+
+      [Folder] E50602F8869DE5FC
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\25\E6DC4029A1E4B4C1\E50602F8869DE5FC
+        Sửa đổi: 2026-01-14 13:12:05
+
+        [File] model-info.pb
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\25\E6DC4029A1E4B4C1\E50602F8869DE5FC\model-info.pb
+          Kích thước: 146.00 B
+          Sửa đổi: 2026-01-14 13:12:06
+
+        [File] model.tflite
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\25\E6DC4029A1E4B4C1\E50602F8869DE5FC\model.tflite
+          Kích thước: 176.29 KB
+          Sửa đổi: 2025-10-28 08:06:12
+
+        [File] visual_model_desktop.tflite
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\25\E6DC4029A1E4B4C1\E50602F8869DE5FC\visual_model_desktop.tflite
+          Kích thước: 3.29 MB
+          Sửa đổi: 2025-10-28 08:06:12
+
+  [Folder] 26
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\26
+    Sửa đổi: 2026-01-14 13:12:06
+
+    [Folder] E6DC4029A1E4B4C1
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\26\E6DC4029A1E4B4C1
+      Sửa đổi: 2026-01-14 13:12:06
+
+      [Folder] 22760A7904C4E96D
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\26\E6DC4029A1E4B4C1\22760A7904C4E96D
+        Sửa đổi: 2026-01-14 13:12:06
+
+        [File] model-info.pb
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\26\E6DC4029A1E4B4C1\22760A7904C4E96D\model-info.pb
+          Kích thước: 416.00 B
+          Sửa đổi: 2026-01-14 13:12:06
+
+        [File] model.tflite
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\26\E6DC4029A1E4B4C1\22760A7904C4E96D\model.tflite
+          Kích thước: 6.95 KB
+          Sửa đổi: 2023-10-02 17:38:46
+
+  [Folder] 43
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\43
+    Sửa đổi: 2026-01-14 13:12:23
+
+    [Folder] E6DC4029A1E4B4C1
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\43\E6DC4029A1E4B4C1
+      Sửa đổi: 2026-01-14 13:12:23
+
+      [Folder] CBCC6EB33098010C
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\43\E6DC4029A1E4B4C1\CBCC6EB33098010C
+        Sửa đổi: 2026-01-14 13:12:24
+
+        [File] model-info.pb
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\43\E6DC4029A1E4B4C1\CBCC6EB33098010C\model-info.pb
+          Kích thước: 138.00 B
+          Sửa đổi: 2026-01-14 13:12:24
+
+        [File] model.tflite
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\43\E6DC4029A1E4B4C1\CBCC6EB33098010C\model.tflite
+          Kích thước: 35.14 MB
+          Sửa đổi: 1980-01-01 00:00:00
+
+        [File] sentencepiece.model
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\43\E6DC4029A1E4B4C1\CBCC6EB33098010C\sentencepiece.model
+          Kích thước: 775.72 KB
+          Sửa đổi: 1980-01-01 00:00:00
+
+  [Folder] 45
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\45
+    Sửa đổi: 2026-01-14 13:12:06
+
+    [Folder] E6DC4029A1E4B4C1
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\45\E6DC4029A1E4B4C1
+      Sửa đổi: 2026-01-14 13:12:06
+
+      [Folder] EBB7747046864D84
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\45\E6DC4029A1E4B4C1\EBB7747046864D84
+        Sửa đổi: 2026-01-14 13:12:06
+
+        [File] model-info.pb
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\45\E6DC4029A1E4B4C1\EBB7747046864D84\model-info.pb
+          Kích thước: 6.94 KB
+          Sửa đổi: 2026-01-14 13:12:06
+
+        [File] model.tflite
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\45\E6DC4029A1E4B4C1\EBB7747046864D84\model.tflite
+          Kích thước: 128.65 KB
+          Sửa đổi: 1980-01-01 00:00:00
+
+  [Folder] 9
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\9
+    Sửa đổi: 2026-01-14 13:11:58
+
+    [Folder] E6DC4029A1E4B4C1
+      Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\9\E6DC4029A1E4B4C1
+      Sửa đổi: 2026-01-14 13:11:58
+
+      [Folder] EC8C9B6F41A68F73
+        Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\9\E6DC4029A1E4B4C1\EC8C9B6F41A68F73
+        Sửa đổi: 2026-01-14 13:11:58
+
+        [File] model-info.pb
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\9\E6DC4029A1E4B4C1\EC8C9B6F41A68F73\model-info.pb
+          Kích thước: 164.00 B
+          Sửa đổi: 2026-01-14 13:12:00
+
+        [File] model.tflite
+          Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store\9\E6DC4029A1E4B4C1\EC8C9B6F41A68F73\model.tflite
+          Kích thước: 29.58 KB
+          Sửa đổi: 1980-01-01 00:00:00
+
+[Folder] OriginTrials
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\OriginTrials
+  Sửa đổi: 2026-01-14 13:11:23
+
+[Folder] PKIMetadata
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\PKIMetadata
+  Sửa đổi: 2026-01-14 13:11:23
+
+[Folder] PlatformExperienceHelper
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\PlatformExperienceHelper
+  Sửa đổi: 2026-01-14 13:11:42
+
+  [File] platform_experience_helper.exe
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\PlatformExperienceHelper\platform_experience_helper.exe
+    Kích thước: 2.51 MB
+    Sửa đổi: 2025-11-06 03:53:10
+
+[Folder] PlatformExperienceHelperMetrics
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\PlatformExperienceHelperMetrics
+  Sửa đổi: 2026-01-14 13:42:23
+
+[Folder] PrivacySandboxAttestationsPreloaded
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\PrivacySandboxAttestationsPreloaded
+  Sửa đổi: 2026-01-14 13:11:23
+
+[Folder] RecoveryImproved
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\RecoveryImproved
+  Sửa đổi: 2026-01-14 13:11:23
+
+[Folder] Safe Browsing
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing
+  Sửa đổi: 2026-01-14 13:43:49
+
+  [File] ChromeExtMalware.store
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\ChromeExtMalware.store
+    Kích thước: 106.00 B
+    Sửa đổi: 2026-01-14 13:14:17
+
+  [File] ChromeExtMalware.store.32_13412870057221650
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\ChromeExtMalware.store.32_13412870057221650
+    Kích thước: 1.81 MB
+    Sửa đổi: 2026-01-14 13:14:17
+
+  [File] UrlBilling.store
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlBilling.store
+    Kích thước: 106.00 B
+    Sửa đổi: 2026-01-14 13:43:49
+
+  [File] UrlBilling.store.4_13412870057285332
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlBilling.store.4_13412870057285332
+    Kích thước: 49.05 KB
+    Sửa đổi: 2026-01-14 13:14:17
+
+  [File] UrlBilling.store.4_13412871829797218
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlBilling.store.4_13412871829797218
+    Kích thước: 49.04 KB
+    Sửa đổi: 2026-01-14 13:43:49
+
+  [File] UrlCsdAllowlist.store
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlCsdAllowlist.store
+    Kích thước: 133.00 B
+    Sửa đổi: 2026-01-14 13:14:17
+
+  [File] UrlCsdAllowlist.store.32_13412870057362050
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlCsdAllowlist.store.32_13412870057362050
+    Kích thước: 832.00 B
+    Sửa đổi: 2026-01-14 13:14:17
+
+  [File] UrlCsdAllowlist.store.4_13412870057361540
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlCsdAllowlist.store.4_13412870057361540
+    Kích thước: 3.91 KB
+    Sửa đổi: 2026-01-14 13:14:17
+
+  [File] UrlCsdDownloadAllowlist.store
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlCsdDownloadAllowlist.store
+    Kích thước: 105.00 B
+    Sửa đổi: 2026-01-14 13:14:17
+
+  [File] UrlCsdDownloadAllowlist.store.32_13412870057321341
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlCsdDownloadAllowlist.store.32_13412870057321341
+    Kích thước: 36.47 KB
+    Sửa đổi: 2026-01-14 13:14:17
+
+  [File] UrlHighConfidenceAllowlist.store
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlHighConfidenceAllowlist.store
+    Kích thước: 106.00 B
+    Sửa đổi: 2026-01-14 13:14:16
+
+  [File] UrlHighConfidenceAllowlist.store.32_13412870056986093
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlHighConfidenceAllowlist.store.32_13412870056986093
+    Kích thước: 298.00 KB
+    Sửa đổi: 2026-01-14 13:14:16
+
+  [File] UrlMalBin.store
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlMalBin.store
+    Kích thước: 106.00 B
+    Sửa đổi: 2026-01-14 13:43:49
+
+  [File] UrlMalBin.store.4_13412870057186089
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlMalBin.store.4_13412870057186089
+    Kích thước: 49.36 KB
+    Sửa đổi: 2026-01-14 13:14:17
+
+  [File] UrlMalBin.store.4_13412871829767478
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlMalBin.store.4_13412871829767478
+    Kích thước: 49.38 KB
+    Sửa đổi: 2026-01-14 13:43:49
+
+  [File] UrlMalware.store
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlMalware.store
+    Kích thước: 106.00 B
+    Sửa đổi: 2026-01-14 13:43:49
+
+  [File] UrlMalware.store.4_13412870057030475
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlMalware.store.4_13412870057030475
+    Kích thước: 37.64 KB
+    Sửa đổi: 2026-01-14 13:14:17
+
+  [File] UrlMalware.store.4_13412871829703639
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlMalware.store.4_13412871829703639
+    Kích thước: 37.65 KB
+    Sửa đổi: 2026-01-14 13:43:49
+
+  [File] UrlSoceng.store
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlSoceng.store
+    Kích thước: 107.00 B
+    Sửa đổi: 2026-01-14 13:43:49
+
+  [File] UrlSoceng.store.4_13412870056523121
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlSoceng.store.4_13412870056523121
+    Kích thước: 18.47 MB
+    Sửa đổi: 2026-01-14 13:14:16
+
+  [File] UrlSoceng.store.4_13412871829113209
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlSoceng.store.4_13412871829113209
+    Kích thước: 18.46 MB
+    Sửa đổi: 2026-01-14 13:43:49
+
+  [File] UrlSubresourceFilter.store
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlSubresourceFilter.store
+    Kích thước: 106.00 B
+    Sửa đổi: 2026-01-14 13:14:17
+
+  [File] UrlSubresourceFilter.store.4_13412870057488685
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlSubresourceFilter.store.4_13412870057488685
+    Kích thước: 226.39 KB
+    Sửa đổi: 2026-01-14 13:14:17
+
+  [File] UrlSuspiciousSite.store
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlSuspiciousSite.store
+    Kích thước: 105.00 B
+    Sửa đổi: 2026-01-14 13:14:17
+
+  [File] UrlSuspiciousSite.store.4_13412870057126912
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlSuspiciousSite.store.4_13412870057126912
+    Kích thước: 12.87 KB
+    Sửa đổi: 2026-01-14 13:14:17
+
+  [File] UrlUws.store
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlUws.store
+    Kích thước: 106.00 B
+    Sửa đổi: 2026-01-14 13:43:49
+
+  [File] UrlUws.store.4_13412870057083919
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlUws.store.4_13412870057083919
+    Kích thước: 124.30 KB
+    Sửa đổi: 2026-01-14 13:14:17
+
+  [File] UrlUws.store.4_13412871829731424
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlUws.store.4_13412871829731424
+    Kích thước: 124.29 KB
+    Sửa đổi: 2026-01-14 13:43:49
+
+[Folder] SafetyTips
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\SafetyTips
+  Sửa đổi: 2026-01-14 13:11:23
+
+[Folder] segmentation_platform
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\segmentation_platform
+  Sửa đổi: 2026-01-14 13:11:23
+
+  [File] ukm_db
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\segmentation_platform\ukm_db
+    Kích thước: 48.00 KB
+    Sửa đổi: 2026-01-14 13:13:23
+
+  [File] ukm_db-wal
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\segmentation_platform\ukm_db-wal
+    Kích thước: 0.00 B
+    Sửa đổi: 2026-01-14 13:13:23
+
+[Folder] ShaderCache
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\ShaderCache
+  Sửa đổi: 2026-01-14 13:11:24
+
+  [File] data_0
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\ShaderCache\data_0
+    Kích thước: 8.00 KB
+    Sửa đổi: 2026-01-14 13:11:23
+
+  [File] data_1
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\ShaderCache\data_1
+    Kích thước: 264.00 KB
+    Sửa đổi: 2026-01-14 13:11:24
+
+  [File] data_2
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\ShaderCache\data_2
+    Kích thước: 8.00 KB
+    Sửa đổi: 2026-01-14 13:11:24
+
+  [File] data_3
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\ShaderCache\data_3
+    Kích thước: 8.00 KB
+    Sửa đổi: 2026-01-14 13:11:24
+
+  [File] index
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\ShaderCache\index
+    Kích thước: 256.36 KB
+    Sửa đổi: 2026-01-14 13:11:23
+
+[Folder] SSLErrorAssistant
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\SSLErrorAssistant
+  Sửa đổi: 2026-01-14 13:11:23
+
+[Folder] Subresource Filter
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Subresource Filter
+  Sửa đổi: 2026-01-14 13:11:23
+
+  [Folder] Unindexed Rules
+    Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Subresource Filter\Unindexed Rules
+    Sửa đổi: 2026-01-14 13:11:23
+
+[Folder] TpcdMetadata
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\TpcdMetadata
+  Sửa đổi: 2026-01-14 13:11:23
+
+[Folder] TrustTokenKeyCommitments
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\TrustTokenKeyCommitments
+  Sửa đổi: 2026-01-14 13:11:23
+
+[File] Variations
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\Variations
+  Kích thước: 86.00 B
+  Sửa đổi: 2026-01-14 13:11:22
+
+[Folder] WasmTtsEngine
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\WasmTtsEngine
+  Sửa đổi: 2026-01-14 13:11:24
+
+[Folder] WidevineCdm
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\WidevineCdm
+  Sửa đổi: 2026-01-14 13:11:24
+
+[Folder] ZxcvbnData
+  Đường dẫn: C:\Users\treant\AppData\Local\Google\Chrome\User Data\ZxcvbnData
+  Sửa đổi: 2026-01-14 13:11:23
+
+================================================================================
+Tổng số items: 703
